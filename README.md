@@ -2,6 +2,8 @@
 
 **DorkForge** is a modern, client-side, zero-trust Google Dork (Advanced Search Query) Generator helper engineered for bug bounty hunters and cybersecurity researchers. It helps security professionals quickly construct sophisticated, nested search parameters without memorizing complex Google Search operators.
 
+![DorkForge Custom Builder Preview](dorkforge-preview.png)
+
 ---
 
 ## 🚀 Key Features
